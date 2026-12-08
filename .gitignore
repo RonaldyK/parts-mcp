@@ -1,0 +1,12 @@
+# Secrets and machine-specific config
+.env
+.mcp.json
+
+# Local caches and downloads
+.jlc_cache/
+datasheets/
+
+# Python
+.venv/
+__pycache__/
+*.pyc

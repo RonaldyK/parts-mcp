@@ -1,0 +1,16 @@
+[project]
+name = "parts-mcp"
+version = "0.1.0"
+description = "MCP server for finding electronic parts and substitutes on Digi-Key and JLCPCB, with datasheet reading"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.13"
+keywords = ["mcp", "digikey", "jlcpcb", "lcsc", "electronics", "components", "claude"]
+dependencies = [
+    "httpx>=0.29.0",
+    "mcp[cli]>=2.3.0",
+    "pymupdf4llm>=2.2",
+    "pypdf>=7.2.0",
+    "python-dotenv>=1.2.4",
+]
