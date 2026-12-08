@@ -72,7 +72,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 Then clone the repository and install the dependencies:
 
 ```powershell
-git clone https://github.com/OWNER/parts-mcp.git
+git clone https://github.com/RonaldyK/parts-mcp.git
 cd parts-mcp
 uv sync
 Copy-Item .env.example .env   # macOS/Linux: cp .env.example .env
